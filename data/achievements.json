@@ -1,6 +1,14 @@
 [
-    {
+  {
     "id": 1,
+    "title": "Certificate of Appreciation Devfest Cloud Surabaya",
+    "year": "2026",
+    "imageSrc": "https://drive.google.com/uc?export=view&id=15hUt7kJqhOgFdFCMCZ7tN9o9XmSCcT1f",
+    "caption": "",
+    "link": "https://event.gdgcloudsurabaya.org/badges/Tn6sXG4Y_bL0msJeGTQwCQ"
+  },
+  {
+    "id": 2,
     "title": "Coding Camp 2026 Powered by DBS Foundation",
     "year": "2026",
     "imageSrc": "https://drive.google.com/uc?export=view&id=1kixlZpKQQjZUT7WB_bmoG4sjBiYv9-nD",
@@ -8,7 +16,7 @@
     "link": "https://drive.google.com/file/d/1FNmK3QEPeC2NcNK3UUE97TV-iUFH9qoi/view?usp=sharing"
   },
   {
-    "id": 2,
+    "id": 3,
     "title": "English for Business Communication",
     "year": "2026",
     "imageSrc": "https://drive.google.com/uc?export=view&id=1zMtu_hgjUqp1OvGC-aSa4J768IQtZFwa",
@@ -16,7 +24,7 @@
     "link": "https://drive.google.com/file/d/1HJZ2cZw3Ow-9lR1FTSNAUTeXoKK3TRU6/view?usp=sharing"
   },
   {
-    "id": 3,
+    "id": 4,
     "title": "Runner-up at the ExplorAItion",
     "year": "2026",
     "imageSrc": "https://drive.google.com/uc?export=view&id=1Kkts9UPpxC_m0yJf4_RiWqkwW1I0cPHr",
@@ -24,7 +32,7 @@
     "link": "https://drive.google.com/file/d/1Kkts9UPpxC_m0yJf4_RiWqkwW1I0cPHr/view?usp=sharing"
   },
   {
-    "id": 4,
+    "id": 5,
     "title": "Figma camp Indonesia batch 5",
     "year": "2025",
     "imageSrc": "https://drive.google.com/uc?export=view&id=1BpV7yoJTprozPy2bvFwamSetKUPBQpJB",
@@ -32,7 +40,7 @@
     "link": "https://drive.google.com/file/d/1BpV7yoJTprozPy2bvFwamSetKUPBQpJB/view?usp=drive_link"
   },
   {
-    "id": 5,
+    "id": 6,
     "title": "Imphnen",
     "year": "2024",
     "imageSrc": "https://drive.google.com/uc?export=view&id=1nfu_NQLSAto71l1VJmUfGAVVYgYAA86h",
