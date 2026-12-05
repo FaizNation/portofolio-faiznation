@@ -9,7 +9,7 @@ export default function Home() {
           Hi, I'm Faiz <span className="animate-wave inline-block">👋</span>
         </h1>
         <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed max-w-2xl">
-          My name is Faiz Nation, but u can call me Faiz or whatever u like.
+          My name is Fadly Fais Fajarudin, but u can call me Faiz or whatever u like.
           I like coding, especially with the help of AI, or what is known as {" "}
           <HoverPeek url="https://www.ibm.com/think/topics/vibe-coding">
             <a

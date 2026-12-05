@@ -17,7 +17,7 @@ export default function About() {
 
         <div className="flex flex-col gap-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed font-sans">
           <p>
-            Okay, let's do this one last time. For real this time. My name is Fadly Faiz Fajarruddin.
+            Okay, let's do this one last time. For real this time. My name is Fadly Fais Fajarudin.
             I was born in karanganyar, Central Java, and I'm a 20 year old. I am a student at the {" "}
             <HoverCard>
               <HoverCardTrigger
