@@ -8,9 +8,7 @@
       "roles": [
         {
           "title": "Next-Gen AI Engineer Cohort",
-          "responsibilities": [
-
-          ]
+          "responsibilities": []
         }
       ]
     },
@@ -73,6 +71,25 @@
         {
           "title": "Social Sciences Major",
           "responsibilities": []
+        }
+      ]
+    }
+  ],
+  "Volunteers": [
+    {
+      "organization": "Google Developer Group Cloud Surabaya",
+      "location": "Surabaya, Indonesia",
+      "period": "Nov 2026",
+      "companyDescription": "I joined as a Curriculum & Facilitator at DevFest Cloud Surabaya 2026, a tech community event hosted by GDG Cloud Surabaya and Women Techmakers Cloud Surabaya designed to bring together developers, engineers, and builders across Surabaya for a deep dive into modern cloud tech.",
+      "roles": [
+        {
+          "title": "Curriculum & Facilitator",
+          "responsibilities": [
+            "Provided on-standby troubleshooting for participants during live technical demos, ensuring attendees resolved setup or code issues quickly without falling behind the speakers' pace.",
+            "Managed participant flow and fast-paced session logistics during the vibe coding challenge, maintaining smooth execution despite staggered and late arrivals.",
+            "Delivered tailored guidance and re-explained challenge instructions individually to late-arriving participants so everyone could catch up and start building promptly.",
+            "Partnered closely with fellow facilitators to keep hands-on sessions organized, responsive, and engaging throughout the event."
+          ]
         }
       ]
     }

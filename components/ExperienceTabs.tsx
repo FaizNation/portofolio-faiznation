@@ -5,9 +5,9 @@ import { motion, AnimatePresence } from "framer-motion";
 
 import experienceDataRaw from "@/data/experiences.json";
 
-type Category = "Experience" | "Education";
+type Category = "Experience" | "Education" | "Volunteers";
 
-const tabs: Category[] = ["Experience", "Education"];
+const tabs: Category[] = ["Experience", "Education", "Volunteers"];
 
 interface Role {
     title: string;
