@@ -136,3 +136,18 @@
 ::-webkit-scrollbar {
     display: none;
 }
+
+@keyframes heatmap-glow {
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(34, 197, 94, 0);
+    }
+    50% {
+        box-shadow: 0 0 6px 2px rgba(34, 197, 94, 0.9);
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .heatmap-glow {
+        animation: heatmap-glow 1.4s ease-in-out infinite;
+    }
+}
