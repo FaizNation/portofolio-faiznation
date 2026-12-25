@@ -151,3 +151,20 @@
         animation: heatmap-glow 1.4s ease-in-out infinite;
     }
 }
+
+.banner-card {
+    transition: filter 0.25s ease;
+}
+
+.banner-card:hover {
+    filter: drop-shadow(0 18px 28px rgba(0, 0, 0, 0.35));
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .banner-card {
+        transition: none;
+    }
+    .banner-card:hover {
+        filter: none;
+    }
+}
