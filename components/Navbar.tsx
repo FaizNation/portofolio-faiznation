@@ -11,7 +11,6 @@ export default function Navbar() {
     const [isSearchOpen, setIsSearchOpen] = useState(false);
 
     const NAV_LINKS = [
-        { name: "About", href: "/about" },
         { name: "Projects", href: "/projects" },
         { name: "Writing", href: "/writing" },
     ];
