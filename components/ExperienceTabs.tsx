@@ -6,9 +6,9 @@ import { ChevronDown } from "lucide-react";
 
 import experienceDataRaw from "@/data/experiences.json";
 
-type Category = "Experience" | "Education" | "Volunteers";
+type Category = "Experience" | "Volunteers";
 
-const tabs: Category[] = ["Experience", "Education", "Volunteers"];
+const tabs: Category[] = ["Experience", "Volunteers"];
 
 interface Role {
     title: string;

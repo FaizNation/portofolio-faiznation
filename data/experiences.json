@@ -53,33 +53,6 @@
       ]
     }
   ],
-  "Education": [
-    {
-      "organization": "State University of Surabaya",
-      "logo": "/img/logo-unesa.webp",
-      "location": "Surabaya, Indonesia",
-      "period": "2024 - Present",
-      "companyDescription": "",
-      "roles": [
-        {
-          "title": "Informatics Engineering",
-          "responsibilities": []
-        }
-      ]
-    },
-    {
-      "organization": "Jumapolo State High School",
-      "logo": "/img/journey/jumapolo.webp",
-      "location": "Karanganyar, Indonesia",
-      "period": "2021 - 2024",
-      "roles": [
-        {
-          "title": "Social Sciences Major",
-          "responsibilities": []
-        }
-      ]
-    }
-  ],
   "Volunteers": [
     {
       "organization": "Google Developer Group Cloud Surabaya",
