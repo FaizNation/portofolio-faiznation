@@ -19,9 +19,9 @@ type SlotLayout = {
 
 const items = bannerDataRaw as BannerItem[];
 
-// Posisi dalam persen, diambil dari rect di Frame 134.svg (kanvas 1275 x 705).
+// Posisi desktop dalam persen, diambil dari rect di Frame 134.svg (kanvas 1275 x 705).
 // x/y adalah titik tengah supaya rotasi dan scale tetap di tengah kartu.
-const layout: Record<string, SlotLayout> = {
+const desktopLayout: Record<string, SlotLayout> = {
     "01": { x: 55.373, y: 35.319, w: 17.098, h: 55.035, rotate: 0 },
     "02": { x: 18.971, y: 44.226, w: 13.788, h: 52.902, rotate: -18.6372 },
     "03": { x: 69.609, y: 66.205, w: 17.215, h: 22.885, rotate: -11.3863 },
@@ -39,6 +39,27 @@ const layout: Record<string, SlotLayout> = {
     "15": { x: 31.497, y: 66.924, w: 20.724, h: 21.082, rotate: 5.35562 },
     "16": { x: 84.103, y: 57.774, w: 9.333, h: 16.879, rotate: 21.7399 },
     "17": { x: 44.235, y: 48.298, w: 11.608, h: 25.39, rotate: 0 },
+};
+
+// Posisi mobile dalam persen, diambil dari rect di Frame 136.svg (kanvas 390 x 652).
+const mobileLayout: Record<string, SlotLayout> = {
+    "01": { x: 50.376, y: 43.209, w: 30.814, h: 32.767, rotate: -7.79093 },
+    "02": { x: 20.259, y: 69.822, w: 24.926, h: 31.631, rotate: -18.6372 },
+    "03": { x: 77.336, y: 68.658, w: 39.466, h: 17.352, rotate: -11.3863 },
+    "04": { x: 29.49, y: 20.727, w: 23.937, h: 25.443, rotate: 27.8412 },
+    "05": { x: 51.546, y: 8.215, w: 9.413, h: 5.63, rotate: -13.0732 },
+    "06": { x: 12.051, y: 87.27, w: 16.41, h: 9.816, rotate: 0 },
+    "07": { x: 49.971, y: 81.271, w: 16.383, h: 9.8, rotate: -22.9938 },
+    "08": { x: 75.083, y: 85.423, w: 15.231, h: 12.147, rotate: 9.49338 },
+    "09": { x: 12.593, y: 43.882, w: 21.538, h: 12.883, rotate: 10.7783 },
+    "10": { x: 73.378, y: 31.924, w: 27.074, h: 26.641, rotate: -25.6379 },
+    "11": { x: 84.253, y: 54.998, w: 24.294, h: 14.532, rotate: -11.068 },
+    "12": { x: 20.128, y: 9.816, w: 22.308, h: 9.816, rotate: 0 },
+    "13": { x: 39.3, y: 89.374, w: 34.872, h: 9.663, rotate: -12.7363 },
+    "14": { x: 89.231, y: 73.16, w: 18.462, h: 11.043, rotate: 0 },
+    "15": { x: 41.17, y: 69.359, w: 39.417, h: 13.263, rotate: 5.35562 },
+    "16": { x: 78.538, y: 15.537, w: 17.781, h: 10.636, rotate: -29.7087 },
+    "17": { x: 31.282, y: 54.755, w: 18.974, h: 13.804, rotate: 0 },
 };
 
 const videoPattern = /\.(mp4|webm|mov|m4v)(?:[?#]|$)/i;
@@ -140,24 +161,30 @@ export default function FooterBanner() {
 
     return (
         <>
-            {/* Mobile: horizontal film strip biar foto tetap besar dan scroll halaman tidak keganggu. */}
-            <div className="w-full bg-zinc-50 dark:bg-black md:hidden">
+            {/* Mobile: layout statis dari Frame 136.svg, tanpa drag. */}
+            <div className="w-full overflow-hidden bg-zinc-50 dark:bg-black md:hidden">
                 <div
                     role="region"
-                    aria-label="Media collage. Swipe to explore."
-                    className="flex snap-x snap-mandatory gap-3 overflow-x-auto px-6 py-6"
+                    aria-label="Media collage."
+                    className="relative mx-auto aspect-[390/652] w-full select-none"
                 >
-                    {items.map((item, index) => {
-                        const slot = layout[item.slot];
+                    {items.map((item) => {
+                        const slot = mobileLayout[item.slot];
                         if (!slot) return null;
-
-                        const aspect = (slot.w / slot.h) * (1275 / 705);
 
                         return (
                             <div
                                 key={item.slot}
-                                style={{ aspectRatio: aspect }}
-                                className="relative h-[190px] shrink-0 snap-center overflow-hidden bg-zinc-200 dark:bg-zinc-900 odd:-rotate-1 even:rotate-1 sm:h-[230px]"
+                                style={{
+                                    left: `${slot.x}%`,
+                                    top: `${slot.y}%`,
+                                    width: `${slot.w}%`,
+                                    height: `${slot.h}%`,
+                                    rotate: `${slot.rotate}deg`,
+                                    translate: "-50% -50%",
+                                    zIndex: zIndex[item.slot],
+                                }}
+                                className="banner-card absolute"
                             >
                                 <BannerMedia item={item} failed={failed} markFailed={markFailed} />
                             </div>
@@ -174,7 +201,7 @@ export default function FooterBanner() {
                     className="relative mx-auto h-full aspect-[1275/705] select-none"
                 >
                     {items.map((item) => {
-                        const slot = layout[item.slot];
+                        const slot = desktopLayout[item.slot];
                         if (!slot) return null;
 
                         return (

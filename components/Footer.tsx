@@ -1,4 +1,4 @@
-import FooterBanner from "./FooterBanner";
+import RouteFooterBanner from "./RouteFooterBanner";
 
 export const dynamic = 'force-dynamic';
 
@@ -24,7 +24,7 @@ export default async function Footer() {
 
     return (
         <footer className="w-full bg-zinc-50 dark:bg-black">
-            <FooterBanner />
+            <RouteFooterBanner />
             <div className="w-full flex justify-center py-8">
                 <div className="w-full max-w-3xl px-16 flex flex-col items-center gap-4 text-xs md:text-sm text-gray-600 dark:text-gray-400 border-t border-black/10 dark:border-white/10 pt-8">
 
