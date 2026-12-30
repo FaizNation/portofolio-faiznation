@@ -18,8 +18,8 @@ export default function Home() {
 
         <div className="flex flex-col gap-6 text-lg text-gray-600 dark:text-gray-400 leading-relaxed font-sans">
           <p>
-            Okay, let's do this one last time. For real this time. My name is Fadly Fais Fajarudin.
-            I was born in karanganyar, Central Java, and I'm a 20 year old. I am a student at the {" "}
+            My name is Fadly Fais.
+            I was born in karanganyar, Central Java, and I'm a 20 yo. I am a student at the {" "}
             <HoverCard>
               <HoverCardTrigger
                 href="https://unesa.ac.id/"
@@ -64,7 +64,7 @@ export default function Home() {
           </p>
 
         </div>
-        
+
         <div className="flex flex-col gap-6 mt-4">
           <div className="h-px w-full bg-gray-200 dark:bg-gray-800" />
           <SkillsTabs />
@@ -82,6 +82,9 @@ export default function Home() {
             <span>ls</span>
           </div>
           <div className="grid grid-cols-2 md:flex md:items-center gap-4 md:gap-8 pl-4">
+            <Link href="/gallery" className="text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors underline decoration-dashed underline-offset-4 decoration-1 hover:decoration-solid">
+              /gallery
+            </Link>
             <Link href="/contact" className="text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors underline decoration-dashed underline-offset-4 decoration-1 hover:decoration-solid">
               /contact
             </Link>

@@ -60,9 +60,9 @@ const SUGGESTIONS: SuggestionItem[] = [
     { title: "Contact Me", href: "/contact", category: "Suggestion" },
 
     { title: "Home", href: "/", category: "Page" },
-    { title: "About", href: "/about", category: "Page" },
     { title: "Projects", href: "/projects", category: "Page" },
-    { title: "Writing", href: "/writing", category: "Page" },
+    { title: "Achievements", href: "/chievements", category: "Page" },
+    { title: "Gallery", href: "/gallery", category: "Page" },
 
     ...PROJECT_SUGGESTIONS,
     ...ACHIEVEMENT_SUGGESTIONS
