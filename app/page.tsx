@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Mail, Instagram, Linkedin, Facebook, Github } from "lucide-react";
 import SkillsTabs from "@/components/SkillsTabs";
 import ExperienceTabs from "@/components/ExperienceTabs";
+import JourneyWord from "@/components/JourneyWord";
 import Header from "@/components/Header";
 import { HoverCard, HoverCardContent, HoverCardTrigger } from "@radix-ui/react-hover-card";
 import Image from "next/image";
@@ -58,7 +59,7 @@ export default function Home() {
             I focus on Software Development. I am a person who is passionate about technology and always curious to learn new things. I am also a person who is responsible and always tries to do my best in everything I do.
           </p>
           <p>
-            Curious about my full professional journey? Take a look at my <a href="/curriculum-vitae_fadly-fais-fajarruddin.pdf" target="_blank" rel="noopener noreferrer" className="underline decoration-dashed hover:decoration-solid underline-offset-4 decoration-1 text-black dark:text-white transition-colors">career</a>.
+            Curious about my full professional <JourneyWord />? Take a look at my <a href="/curriculum-vitae_fadly-fais-fajarruddin.pdf" target="_blank" rel="noopener noreferrer" className="underline decoration-dashed hover:decoration-solid underline-offset-4 decoration-1 text-black dark:text-white transition-colors">career</a>.
           </p>
 
         </div>
