@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Mail, Instagram, Linkedin, Facebook, Github } from "lucide-react";
 import SkillsTabs from "@/components/SkillsTabs";
+import OpenCodeUsage from "@/components/OpenCodeUsage";
 import ExperienceTabs from "@/components/ExperienceTabs";
 import JourneyWord from "@/components/JourneyWord";
 import Header from "@/components/Header";
@@ -64,9 +65,10 @@ export default function Home() {
 
         </div>
         
-        <div className="flex flex-col gap-4 mt-4">
+        <div className="flex flex-col gap-6 mt-4">
           <div className="h-px w-full bg-gray-200 dark:bg-gray-800" />
           <SkillsTabs />
+          <OpenCodeUsage />
         </div>
 
         <div className="flex flex-col gap-4">
