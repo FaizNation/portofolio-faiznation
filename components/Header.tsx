@@ -1,18 +1,26 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Instagram, Linkedin, Github } from "lucide-react";
+import profilePhoto from "@/public/img/foto-profile.webp";
 
+// shortcut: angka followers LinkedIn & Instagram masih placeholder, sesuaikan di sini
 const socials = [
-  { label: "LinkedIn", href: "https://www.linkedin.com/in/fadly-fais-fajarruddin/", Icon: Linkedin },
-  { label: "Instagram", href: "https://www.instagram.com/faiz_natioon/", Icon: Instagram },
-  { label: "GitHub", href: "https://github.com/FaizNation", Icon: Github },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/fadly-fais-fajarruddin/", followers: "1K", Icon: Linkedin },
+  { label: "Instagram", href: "https://www.instagram.com/faiz_natioon/", followers: "559", Icon: Instagram },
+  { label: "GitHub", href: "https://github.com/FaizNation", followers: "68", Icon: Github },
 ];
 
 export default function Header() {
   return (
     <div className="flex items-start gap-3">
-      <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-gray-200 dark:bg-gray-800 text-base font-semibold text-gray-700 dark:text-gray-300">
-        FF
-      </div>
+      <Image
+        src={profilePhoto}
+        alt="Fadly Fais Fajarudin"
+        width={56}
+        height={56}
+        priority
+        className="h-14 w-14 shrink-0 rounded-full object-cover"
+      />
       <div className="flex flex-col gap-2">
         <div className="flex flex-col">
           <h1 className="font-serif text-xl font-semibold leading-tight text-black dark:text-white">
@@ -23,17 +31,16 @@ export default function Header() {
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
-          {/* shortcut: angka 1.2K masih placeholder, ganti dengan angka asli */}
-          {socials.map(({ label, href, Icon }) => (
+          {socials.map(({ label, href, followers, Icon }) => (
             <Link
               key={label}
               href={href}
               target="_blank"
-              aria-label={`${label}: 1.2K`}
+              aria-label={`${label}: ${followers}`}
               className="flex items-center gap-1.5 rounded-full bg-gray-100 dark:bg-gray-900 px-3 py-1 text-xs text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors"
             >
               <Icon className="w-3.5 h-3.5" />
-              <span>1.2K</span>
+              <span>{followers}</span>
             </Link>
           ))}
         </div>
