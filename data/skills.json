@@ -1,26 +1,36 @@
 {
     "Languages": [
-        "Java",
-        "JavaScript",
-        "Python",
-        "SQL",
-        "Dart",
-        "PHP"
+        { "name": "Java", "file": "java.svg" },
+        { "name": "JavaScript", "file": "js.svg" },
+        { "name": "Python", "file": "python.svg" },
+        { "name": "SQL", "file": "mysql.svg" },
+        { "name": "Dart", "file": "dart.svg" },
+        { "name": "PHP", "file": "php.svg" }
     ],
     "Frameworks": [
-        "Next.js",
-        "Tailwind CSS",
-        "Node.js",
-        "Flutter",
-        "Laravel"
+        { "name": "Next.js", "file": "nextjs2.svg", "fileDark": "nextjs2.svg" },
+        { "name": "Tailwind CSS", "file": "tailwindcss.svg" },
+        { "name": "Node.js", "file": "nodejs.svg" },
+        { "name": "Flutter", "file": "flutter.svg" },
+        { "name": "Laravel", "file": "laravel.svg" },
+        { "name": "Express.js", "file": "expressjs.svg", "fileDark": "expressjs.svg" },
+        { "name": "React.js", "file": "react.svg" },
+        { "name": "Vite.js", "file": "vitejs.svg" }
     ],
     "Tools": [
-        "Git",
-        "VS Code",
-        "Figma",
-        "Postman",
-        "Vercel",
-        "Antigravity",
-        "Android Studio"
+        { "name": "Github", "file": "github.svg", "fileDark": "github.svg" },
+        { "name": "VS Code", "file": "vscode.svg" },
+        { "name": "Figma", "file": "figma.svg" },
+        { "name": "Postman", "file": "postman.svg" },
+        { "name": "Vercel", "file": "vercel.svg", "fileDark": "vercel.svg" },
+        { "name": "Antigravity" },
+        { "name": "Android Studio" },
+        { "name": "Claude", "file": "claude.svg" },
+        { "name": "Colab", "file": "colab.svg" },
+        { "name": "Docker", "file": "docker.svg" },
+        { "name": "Firebase", "file": "firebase.svg" },
+        { "name": "Gcloud", "file": "gcloud.svg" },
+        { "name": "Gemini", "file": "gemini.svg" },
+        { "name": "Supabase", "file": "supabase.svg" }
     ]
 }

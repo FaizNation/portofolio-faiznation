@@ -145,10 +145,10 @@ export default function OpenCodeUsage() {
                         <span className="text-red-500 dark:text-red-400">{error}</span>
                     ) : payload && year ? (
                         <span>
-                            {formatTokens(yearTokens)} OpenCode tokens in {year}
+                            {formatTokens(yearTokens)} tokens in {year}
                         </span>
                     ) : (
-                        <span className="animate-pulse">Loading OpenCode tokens...</span>
+                        <span className="animate-pulse">Loading tokens...</span>
                     )}
                 </span>
                 {years.length > 0 && (
