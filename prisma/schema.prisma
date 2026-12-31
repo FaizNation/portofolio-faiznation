@@ -64,3 +64,20 @@ model Comment {
   parent    Comment?  @relation("CommentReplies", fields: [parentId], references: [id])
   replies   Comment[] @relation("CommentReplies")
 }
+
+model OpenCodeUsageDaily {
+  id               String   @id @default(cuid())
+  day              String
+  provider         String
+  model            String
+  requests         Int
+  inputTokens      BigInt
+  outputTokens     BigInt
+  reasoningTokens  BigInt   @default(0)
+  cacheReadTokens  BigInt
+  cacheWriteTokens BigInt
+  updatedAt        DateTime @updatedAt
+
+  @@unique([day, provider, model])
+  @@index([day])
+}

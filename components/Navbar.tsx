@@ -10,11 +10,7 @@ export default function Navbar() {
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
     const [isSearchOpen, setIsSearchOpen] = useState(false);
 
-    const NAV_LINKS = [
-        { name: "About", href: "/about" },
-        { name: "Projects", href: "/projects" },
-        { name: "Writing", href: "/writing" },
-    ];
+
 
     useEffect(() => {
         const handleKeyDown = (e: KeyboardEvent) => {
@@ -82,12 +78,7 @@ export default function Navbar() {
                         </svg>
                     </Link>
                     <div className="hidden md:flex items-center gap-6 text-sm font-medium text-gray-600 dark:text-gray-400">
-                        {NAV_LINKS.map((link) => (
-                            <Link key={link.name} href={link.href} className="relative group transition-colors hover:text-black dark:hover:text-white">
-                                {link.name}
-                                <span className="absolute left-0 -bottom-1 w-full h-[1px] bg-black dark:bg-white scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left" />
-                            </Link>
-                        ))}
+
                     </div>
                 </div>
 
@@ -127,43 +118,7 @@ export default function Navbar() {
                                 d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
                             />
                         </svg>
-                    </button>
-
-                    {/* Mobile Menu Button */}
-                    <button
-                        onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-                        className="md:hidden p-2 text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white"
-                    >
-                        {isMobileMenuOpen ? (
-                            <svg
-                                className="w-6 h-6"
-                                fill="none"
-                                stroke="currentColor"
-                                viewBox="0 0 24 24"
-                            >
-                                <path
-                                    strokeLinecap="round"
-                                    strokeLinejoin="round"
-                                    strokeWidth={2}
-                                    d="M6 18L18 6M6 6l12 12"
-                                />
-                            </svg>
-                        ) : (
-                            <svg
-                                className="w-6 h-6"
-                                fill="none"
-                                stroke="currentColor"
-                                viewBox="0 0 24 24"
-                            >
-                                <path
-                                    strokeLinecap="round"
-                                    strokeLinejoin="round"
-                                    strokeWidth={2}
-                                    d="M4 6h16M4 12h16M4 18h16"
-                                />
-                            </svg>
-                        )}
-                    </button>
+                    </button>   
                 </div>
             </nav>
 
@@ -177,18 +132,6 @@ export default function Navbar() {
                         transition={{ duration: 0.2 }}
                         className="fixed top-16 left-0 right-0 z-30 bg-white/90 dark:bg-black/90 backdrop-blur-md border-b border-black/10 dark:border-white/10 md:hidden"
                     >
-                        <div className="flex flex-col p-4 gap-4">
-                            {NAV_LINKS.map((link) => (
-                                <Link
-                                    key={link.name}
-                                    href={link.href}
-                                    className="text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white py-2 transition-colors"
-                                    onClick={() => setIsMobileMenuOpen(false)}
-                                >
-                                    {link.name}
-                                </Link>
-                            ))}
-                        </div>
                     </motion.div>
                 )}
             </AnimatePresence>

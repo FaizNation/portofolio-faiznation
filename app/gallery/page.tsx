@@ -27,7 +27,7 @@ export default function Gallery() {
     return (
         <div className="w-full max-w-3xl flex flex-col px-8 md:px-16 bg-white dark:bg-black">
             <section className="flex flex-col gap-8 py-16">
-                <Link href="/about" className="text-sm font-mono text-gray-500 hover:text-black dark:hover:text-white transition-colors mb-2 w-fit">
+                <Link href="/" className="text-sm font-mono text-gray-500 hover:text-black dark:hover:text-white transition-colors mb-2 w-fit">
                     &gt; cd ..
                 </Link>
                 <div className="flex flex-col gap-2">

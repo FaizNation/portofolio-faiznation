@@ -136,3 +136,47 @@
 ::-webkit-scrollbar {
     display: none;
 }
+
+@keyframes heatmap-glow {
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(34, 197, 94, 0);
+    }
+    50% {
+        box-shadow: 0 0 6px 2px rgba(34, 197, 94, 0.9);
+    }
+}
+
+@keyframes heatmap-glow-blue {
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(56, 189, 248, 0);
+    }
+    50% {
+        box-shadow: 0 0 6px 2px rgba(56, 189, 248, 0.9);
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .heatmap-glow {
+        animation: heatmap-glow 1.4s ease-in-out infinite;
+    }
+    .heatmap-glow-blue {
+        animation: heatmap-glow-blue 1.4s ease-in-out infinite;
+    }
+}
+
+.banner-card {
+    transition: filter 0.25s ease;
+}
+
+.banner-card:hover {
+    filter: drop-shadow(0 18px 28px rgba(0, 0, 0, 0.35));
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .banner-card {
+        transition: none;
+    }
+    .banner-card:hover {
+        filter: none;
+    }
+}

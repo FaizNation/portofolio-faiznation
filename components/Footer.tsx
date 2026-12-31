@@ -1,3 +1,5 @@
+import RouteFooterBanner from "./RouteFooterBanner";
+
 export const dynamic = 'force-dynamic';
 
 export default async function Footer() {
@@ -21,8 +23,10 @@ export default async function Footer() {
     }
 
     return (
-        <footer className="w-full flex justify-center bg-zinc-50 dark:bg-black py-8">
-            <div className="w-full max-w-3xl px-16 flex flex-col items-center gap-4 text-xs md:text-sm text-gray-600 dark:text-gray-400 border-t border-black/10 dark:border-white/10 pt-8">
+        <footer className="w-full bg-zinc-50 dark:bg-black">
+            <RouteFooterBanner />
+            <div className="w-full flex justify-center py-8">
+                <div className="w-full max-w-3xl px-16 flex flex-col items-center gap-4 text-xs md:text-sm text-gray-600 dark:text-gray-400 border-t border-black/10 dark:border-white/10 pt-8">
 
                 <div className="flex flex-col md:flex-row items-center gap-2 md:gap-6 font-medium">
                     <div className="flex items-center gap-2">
@@ -66,6 +70,7 @@ export default async function Footer() {
                 </div>
 
                 <p>© {new Date().getFullYear()} FaizNation. All rights reserved.</p>
+                </div>
             </div>
         </footer>
     );

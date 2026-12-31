@@ -2,6 +2,7 @@
   "Experience": [
     {
       "organization": "Asah led by Dicoding Supported by Goto",
+      "logo": "/img/journey/asah_logo.webp",
       "location": "Remote",
       "period": "Aug 2026 - Present",
       "companyDescription": "Asah is Dicoding’s latest online bootcamp program. It is designed for college students in the form of a Self-Directed Certified Independent Study program.",
@@ -14,6 +15,7 @@
     },
     {
       "organization": "Coding Camp powered by DBS Foundation",
+      "logo": "/img/journey/cc_logo.webp",
       "location": "Remote",
       "period": "Feb 2026 - Jul 2026",
       "companyDescription": "A free, online, intensive information technology training scholarship program initiated by the DBS Foundation in collaboration with the developer platform Dicoding.",
@@ -29,6 +31,7 @@
     },
     {
       "organization": "Diginesa",
+      "logo": "/img/journey/diginesa_logo.webp",
       "location": "Surabaya, Indonesia",
       "period": "Apr 2025 - May 2026",
       "companyDescription": "Diginesa is a digital transformation platform that offers innovative solutions and digital education to accelerate technological advancement in Indonesia. .",
@@ -50,34 +53,10 @@
       ]
     }
   ],
-  "Education": [
-    {
-      "organization": "State University of Surabaya",
-      "location": "Surabaya, Indonesia",
-      "period": "2024 - Present",
-      "companyDescription": "",
-      "roles": [
-        {
-          "title": "Informatics Engineering",
-          "responsibilities": []
-        }
-      ]
-    },
-    {
-      "organization": "Jumapolo State High School",
-      "location": "Karanganyar, Indonesia",
-      "period": "2021 - 2024",
-      "roles": [
-        {
-          "title": "Social Sciences Major",
-          "responsibilities": []
-        }
-      ]
-    }
-  ],
   "Volunteers": [
     {
-      "organization": "Google Developer Group Cloud Surabaya",
+      "organization": "Devfest GDG Cloud Surabaya",
+      "logo": "/img/journey/gdg_cloud_surabaya_logo.webp",
       "location": "Surabaya, Indonesia",
       "period": "Nov 2026",
       "companyDescription": "I joined as a Curriculum & Facilitator at DevFest Cloud Surabaya 2026, a tech community event hosted by GDG Cloud Surabaya and Women Techmakers Cloud Surabaya designed to bring together developers, engineers, and builders across Surabaya for a deep dive into modern cloud tech.",
